@@ -11,3 +11,4 @@ This repository contains my JavaScript activities and assignments from Weeks 1â€
 
 ### Purpose
 To organize and demonstrate my progress in JavaScript programming and GitHub.
+All JavaScript source files have been organized and uploaded.
